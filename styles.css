@@ -293,9 +293,10 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
 .artwork-card:nth-child(even) { direction: rtl; }
 .artwork-card:nth-child(even) > * { direction: ltr; }
 .artwork-card img {
-  width: 100%; aspect-ratio: 4/5; object-fit: cover;
+  width: 100%; object-fit: contain;
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-sm);
+  background: var(--bg-deep);
 }
 .artwork-info h3 { margin-bottom: 16px; }
 .artwork-info .story {
@@ -315,7 +316,7 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
 .artwork-price .amount { font-size: 1.3rem; color: var(--gold-dark); font-family: "Cormorant Garamond", Georgia, serif; }
 @media (max-width: 900px) {
   .artwork-card { grid-template-columns: 1fr; direction: ltr; }
-  .artwork-card img { aspect-ratio: 4/3; }
+  .artwork-card img { aspect-ratio: auto; max-height: 80vh; }
 }
 
 /* ── Quote ── */
