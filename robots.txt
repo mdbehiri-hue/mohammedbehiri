@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdbehiri-hue.github.io/mohammedbehiri/sitemap.xml
