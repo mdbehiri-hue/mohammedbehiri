@@ -69,6 +69,14 @@
   ]
 }
 </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378HPCQWHR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378HPCQWHR');
+</script>
 </head>
 <body>
 
@@ -476,6 +484,19 @@ document.addEventListener('keydown', (e) => {
     lightbox.classList.remove('active');
     document.body.style.overflow = '';
   }
+});
+
+// GA4: Shopier outbound click tracking
+document.querySelectorAll('a[href*="shopier.com"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    if (typeof gtag === 'function') {
+      gtag('event', 'shopier_click', {
+        link_url: link.href,
+        link_text: (link.innerText || '').trim().slice(0, 100),
+        page_location: window.location.href
+      });
+    }
+  });
 });
 </script>
 
