@@ -85,11 +85,20 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
 .nav.scrolled { background: rgba(245,239,230,0.95); box-shadow: 0 4px 30px rgba(42,31,20,0.06); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 0; }
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   font: 500 1.05rem/1 "Inter", Arial, sans-serif;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--ink);
+}
+.brand-signature {
+  display: block;
+  width: auto;
+  height: 46px;
+  flex: 0 0 auto;
 }
 .nav-links { display: flex; gap: 32px; font: 500 0.85rem/1 "Inter", Arial, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; }
 .nav-links a { text-decoration: none; color: var(--muted); transition: color .2s; position: relative; }
@@ -106,6 +115,9 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
 .nav-cta:hover { transform: translateY(-1px); box-shadow: var(--shadow-sm); }
 @media (max-width: 768px) {
   .nav-links { display: none; }
+  .brand { gap: 8px; font-size: 0.9rem; letter-spacing: 0.12em; }
+  .brand-signature { height: 36px; }
+  .nav-cta { padding: 10px 16px; font-size: 0.72rem; }
 }
 
 /* ── Hero ── */
