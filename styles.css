@@ -594,12 +594,12 @@ footer {
 .hero { position: relative; overflow: hidden; }
 .hero-besmele {
   position: absolute;
-  right: max(10px, 1.5vw);
+  right: 0;
   top: 50%;
   transform: translateY(-50%);
-  width: min(42vw, 680px);
+  width: min(38vw, 620px);
   height: auto;
-  opacity: 0.92;
+  opacity: 1;
   pointer-events: none;
   z-index: 1;
 }
