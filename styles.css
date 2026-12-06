@@ -589,3 +589,25 @@ footer {
   text-align: center;
 }
 .about-image img { width: 100%; height: auto; display: block; }
+
+/* Hero besmele - far right decorative */
+.hero { position: relative; overflow: hidden; }
+.hero-besmele {
+  position: absolute;
+  right: max(16px, 2vw);
+  top: 50%;
+  transform: translateY(-50%);
+  height: min(72vh, 720px);
+  width: auto;
+  opacity: 0.88;
+  pointer-events: none;
+  z-index: 1;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.08));
+}
+.hero-grid, .hero-bg { position: relative; z-index: 2; }
+@media (max-width: 1200px) {
+  .hero-besmele { opacity: 0.22; right: 0; }
+}
+@media (max-width: 700px) {
+  .hero-besmele { display: none; }
+}
