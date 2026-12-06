@@ -597,7 +597,7 @@ footer {
   right: max(8px, 1vw);
   top: 50%;
   transform: translateY(-50%);
-  height: min(130vh, 1400px);
+  height: min(105vh, 1050px);
   width: auto;
   opacity: 1;
   pointer-events: none;
