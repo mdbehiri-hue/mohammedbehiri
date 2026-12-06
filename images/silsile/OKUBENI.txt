@@ -1,0 +1,13 @@
+﻿SILSILE SAYFASI FOTOGRAFLARI
+============================
+
+Bu klasore su iki dosyayi koyun (dosya adlari tam boyle olmali):
+
+  hamit-aytac.jpg    -> Hattat Hamit Aytaç portresi
+  hasan-celebi.jpg   -> Hattat Hasan Çelebi portresi
+
+Notlar:
+- Kare (1:1) kirpim en iyi sonucu verir; en az 600x600 px, tercihen 1200x1200.
+- Dosyalar koyuldugu an sayfada otomatik gorunur, kod degisikligi gerekmez.
+- Dosya yoksa sayfa zarif bir bas harf madalyonu (HA / HÇ) gosterir.
+- Muhammed Behiri icin mevcut images/portrait-artwork.jpg kullaniliyor.
