@@ -726,3 +726,42 @@ html[lang="ar"] .brand span { font-size: 1.7rem; letter-spacing: 0; line-height:
 .lead-box h3 { margin: 0 0 8px; font-size: 1.6rem; }
 .lead-box p { margin: 0 0 16px; color: var(--muted); max-width: 680px; }
 .lead-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+
+/* Silsile CTA - gold leaf framed */
+.btn-silsile {
+  position: relative;
+  padding: 16px 34px;
+  color: #6a4d18 !important;
+  background: linear-gradient(180deg, #fbf3dd 0%, #f0dfb0 45%, #e3c77a 100%);
+  border: 1px solid #b9923e !important;
+  border-radius: 6px;
+  box-shadow:
+    0 0 0 3px #f8f1df,
+    0 0 0 4px #d6b86a,
+    0 6px 0 #b98f3a,
+    0 10px 18px rgba(90, 62, 18, 0.22),
+    inset 0 1px 0 rgba(255,255,255,0.85);
+  text-transform: none;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+  transform: translateY(0);
+}
+.btn-silsile::before {
+  content: "";
+  position: absolute; inset: 5px;
+  border: 1px solid rgba(154, 112, 34, 0.45);
+  border-radius: 3px;
+  pointer-events: none;
+}
+.btn-silsile:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 3px #f8f1df,
+    0 0 0 4px #d6b86a,
+    0 8px 0 #b98f3a,
+    0 14px 22px rgba(90, 62, 18, 0.26),
+    inset 0 1px 0 rgba(255,255,255,0.9);
+  color: #5a4012 !important;
+}
+.btn-silsile:active { transform: translateY(3px); box-shadow: 0 0 0 3px #f8f1df, 0 0 0 4px #d6b86a, 0 2px 0 #b98f3a, 0 6px 10px rgba(90,62,18,0.18), inset 0 1px 0 rgba(255,255,255,0.85); }
