@@ -153,8 +153,20 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
   cursor: pointer;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-primary { background: var(--ink); color: #fffaf2; box-shadow: var(--shadow); }
-.btn-primary:hover { box-shadow: 0 28px 80px rgba(42,31,20,0.14); }
+.btn-primary {
+  background: linear-gradient(180deg, #d9b65c 0%, #c89a3b 100%);
+  color: #2a1f12;
+  border: 1px solid #b8892f;
+  box-shadow: 0 6px 18px rgba(122,92,46,0.22), inset 0 1px 0 rgba(255,255,255,0.35);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.btn-primary:hover {
+  background: linear-gradient(180deg, #e2c06b 0%, #d3a648 100%);
+  color: #1f170d;
+  box-shadow: 0 10px 26px rgba(122,92,46,0.30), inset 0 1px 0 rgba(255,255,255,0.45);
+  transform: translateY(-2px);
+}
 .btn-secondary { border: 1px solid var(--line); background: rgba(255,255,255,0.4); backdrop-filter: blur(8px); }
 .btn-secondary:hover { border-color: var(--gold); color: var(--gold-dark); }
 .hero-figure {
