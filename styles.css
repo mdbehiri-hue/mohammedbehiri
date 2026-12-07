@@ -655,3 +655,33 @@ html[lang="ar"] .brand span { font-size: 1.7rem; letter-spacing: 0; line-height:
 [dir="rtl"] .hero-text, [dir="rtl"] .about-text, [dir="rtl"] .contact-card, [dir="rtl"] .footer-desc { text-align: right; }
 [dir="rtl"] .hero-actions { justify-content: flex-start; }
 [dir="rtl"] .about-stats { direction: rtl; }
+
+
+/* -- Work/Detail layout (multilingual pages) -- */
+.work-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; margin-top: 32px; }
+.work-figure img { width: 100%; height: auto; display: block; }
+.work-info h3 { margin-bottom: 16px; }
+.price-block { margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.price-block .label { font: 500 0.72rem/1 "Inter", Arial, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.price-block .price { font: 500 2rem/1.1 "Cormorant Garamond", Georgia, serif; color: var(--gold-dark); }
+.price-block .price small { font-size: 0.9rem; margin-left: 4px; color: var(--muted); }
+.price-block .shipping { margin-top: 8px; font-size: 0.92rem; color: var(--muted); }
+.detail-grid { display: grid; grid-template-columns: minmax(120px, 180px) 1fr; gap: 10px 20px; margin: 0 0 24px; }
+.detail-grid dt { font: 500 0.78rem/1.5 "Inter", Arial, sans-serif; letter-spacing: 0.04em; color: var(--muted); }
+.detail-grid dd { margin: 0; font-size: 0.98rem; line-height: 1.6; color: var(--ink); }
+.work-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.thumb-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.thumb-item { margin: 0; }
+.thumb-item img { width: 100%; height: 260px; object-fit: cover; display: block; cursor: zoom-in; }
+.thumb-label { margin-top: 8px; font-size: 0.82rem; color: var(--muted); letter-spacing: 0.02em; }
+.materials { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
+.material { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 0.92rem; }
+.material-icon { color: var(--gold); font-size: 1rem; }
+
+@media (max-width: 900px) {
+  .work-layout { grid-template-columns: 1fr; gap: 24px; }
+  .thumb-strip { grid-template-columns: 1fr; }
+  .thumb-item img { height: auto; }
+}
+[dir="rtl"] .detail-grid { text-align: right; }
+[dir="rtl"] .price-block .price small { margin-left: 0; margin-right: 4px; }
