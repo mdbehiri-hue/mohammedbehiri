@@ -698,3 +698,31 @@ html[lang="ar"] .brand span { font-size: 1.7rem; letter-spacing: 0; line-height:
 }
 [dir="rtl"] .detail-grid { text-align: right; }
 [dir="rtl"] .price-block .price small { margin-left: 0; margin-right: 4px; }
+
+
+/* floating contact */
+.float-contact {
+  position: fixed; right: 18px; bottom: 18px; z-index: 120;
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 12px 18px; border-radius: 999px;
+  background: #1f3a2e; color: #f7f2e8; text-decoration: none;
+  font: 600 0.82rem/1 "Inter", Arial, sans-serif; letter-spacing: 0.03em;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.16);
+}
+.float-contact:hover { transform: translateY(-2px); color: #fff; }
+.float-contact svg { width: 18px; height: 18px; fill: currentColor; flex: 0 0 auto; }
+
+/* trust/purchase notes */
+.trust-box { margin-top: 18px; padding: 16px 18px; border: 1px solid var(--line); background: #fbf7f0; }
+.trust-box h4 { font: 600 0.78rem/1.2 "Inter", Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.trust-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.trust-list li { font-size: 0.9rem; color: var(--ink); padding-left: 18px; position: relative; }
+.trust-list li::before { content: "✓"; position: absolute; left: 0; color: var(--gold-dark); font-weight: 700; }
+[dir="rtl"] .trust-list li { padding-left: 0; padding-right: 18px; }
+[dir="rtl"] .trust-list li::before { left: auto; right: 0; }
+
+/* newsletter / lead */
+.lead-box { margin-top: 28px; padding: 28px; border: 1px solid #dcc27a; background: linear-gradient(180deg,#fffaf0,#f7f1e5); box-shadow: 0 0 0 4px #f7f1e5, 0 0 0 5px rgba(220,194,122,0.45); }
+.lead-box h3 { margin: 0 0 8px; font-size: 1.6rem; }
+.lead-box p { margin: 0 0 16px; color: var(--muted); max-width: 680px; }
+.lead-actions { display: flex; gap: 12px; flex-wrap: wrap; }
